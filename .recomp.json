@@ -1,0 +1,15 @@
+{
+  "game": "Kengo: Master of Bushido",
+  "system": "PS2",
+  "type": "decomp",
+  "project": "kengo_ps2_remix",
+  "status": "exploring",
+  "approach": "Recover readable source and compare compiled functions against the original program.",
+  "notes": "Snapshot 2026-12-14: 621/2,481 rows marked matched; 36,480/665,988 recorded bytes (5.48%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Documentation-only staging; public source or a release is needed for listing.",
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "original": {
+    "serial": "SLUS-20021",
+    "region": "North America",
+    "sha1": "f3252cc71f5728f672cbae848d75126d1eaf03be"
+  }
+}
