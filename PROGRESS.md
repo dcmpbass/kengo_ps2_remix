@@ -1,10 +1,10 @@
 # Progress
 
-Captured 2026-12-14T06:39:30.077401+00:00.
+Captured 2026-12-19T03:21:44.068835+00:00.
 
 | Target | Matched / total function rows | Matched / total recorded bytes |
 | --- | --- | --- |
-| slus-20021 | 621 / 2,481 | 36,480 / 665,988 |
+| slus-20021 | 658 / 2,481 | 41,556 / 665,988 |
 
 Counts are stored function rows and sums of size, including libraries, imported records, duplicates and parent/funclet records where present. They are not whole-binary completion. No fresh compile, complete build or gameplay verification was performed.
 

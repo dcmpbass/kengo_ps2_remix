@@ -5,7 +5,7 @@
   "project": "kengo_ps2_remix",
   "status": "exploring",
   "approach": "Recover readable source and compare compiled functions against the original program.",
-  "notes": "Snapshot 2026-12-14: 621/2,481 rows marked matched; 36,480/665,988 recorded bytes (5.48%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Public source or a release is still needed for listing.",
+  "notes": "Snapshot 2026-12-19: 658/2,481 rows marked matched; 41,556/665,988 recorded bytes (6.24%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Public source or a release is still needed for listing.",
   "$schema": "https://recomp.fyi/schema/v1.json",
   "original": {
     "serial": "SLUS-20021",
